@@ -1,0 +1,19 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ktGrad1" x1="10" y1="8" x2="34" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="ktGrad2" x1="22" y1="42" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0b1026" stroke="rgba(129,140,248,0.45)" stroke-width="2"/>
+  <!-- Cryptic vertical shard (tilted/chamfered) -->
+  <path d="M22 12L32 16V40L22 46V12Z" fill="url(#ktGrad1)"/>
+  <!-- Floating angular horizontal shard creating a hidden abstract L -->
+  <path d="M26 48L50 40L46 52H22L26 48Z" fill="url(#ktGrad2)"/>
+  <!-- Subtle futuristic accent dot -->
+  <circle cx="44" cy="22" r="4" fill="#22d3ee" opacity="0.9"/>
+</svg>
