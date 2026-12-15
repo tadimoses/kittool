@@ -320,7 +320,103 @@
     td, th { border-color: #cbd5e1 !important; color: #0f172a !important; }
     .totals { color: #0f172a !important; }
   }
+
+  .share-bar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-top: 18px; padding: 14px 18px; border-radius: 14px;
+    background: rgba(34, 211, 238, 0.08); border: 1px solid rgba(34, 211, 238, 0.25);
+  }
+  .share-bar span { font-size: 0.9rem; color: #cbd5e1; font-weight: 600; }
+  .wa-btn {
+    display: inline-flex; align-items: center; gap: 7px; text-decoration: none;
+    background: #16a34a; color: #fff; padding: 9px 16px; border-radius: 9px;
+    font-weight: 700; font-size: 0.86rem; transition: opacity 0.2s, transform 0.15s;
+  }
+  .wa-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .aff-box {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    padding: 20px 22px; border-radius: 16px; margin-bottom: 24px;
+    background: linear-gradient(135deg, rgba(99,102,241,0.16), rgba(236,72,153,0.12));
+    border: 1px solid rgba(168, 85, 247, 0.38);
+  }
+  .aff-box h3 { margin: 4px 0 4px; font-family: 'Space Grotesk', sans-serif; font-size: 1.08rem; color: #fff; }
+  .aff-box p { margin: 0; font-size: 0.88rem; color: #cbd5e1; }
+  .aff-tag { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #f472b6; }
+
+
+  .tip-nav-btn {
+    background: linear-gradient(135deg, #f59e0b, #ec4899) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 0 14px rgba(245, 158, 11, 0.35);
+  }
+  .tip-nav-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .tip-strip {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-top: 14px; padding: 14px 18px; border-radius: 14px;
+    background: linear-gradient(135deg, rgba(245,158,11,0.14), rgba(236,72,153,0.12));
+    border: 1px solid rgba(245, 158, 11, 0.38);
+  }
+  .tip-strip span { font-size: 0.9rem; color: #fde68a; font-weight: 600; }
+  .tip-btn {
+    display: inline-flex; align-items: center; gap: 7px; text-decoration: none;
+    background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff;
+    padding: 9px 16px; border-radius: 9px; font-weight: 700; font-size: 0.86rem;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3); transition: transform 0.15s, opacity 0.15s;
+  }
+  .tip-btn:hover { transform: translateY(-1px); opacity: 0.94; }
+  .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 14px 0; }
+  .tier-btn {
+    padding: 12px 10px; border-radius: 12px; border: 1px solid rgba(129, 140, 248, 0.35);
+    background: rgba(15, 23, 42, 0.85); color: #f8fafc; font-weight: 700; cursor: pointer;
+    font-size: 0.92rem; transition: all 0.2s; text-align: center;
+  }
+  .tier-btn:hover, .tier-btn.active {
+    border-color: #f59e0b; background: rgba(245, 158, 11, 0.18); color: #fde68a;
+  }
+  .curr-bar {
+    display: inline-flex; gap: 6px; padding: 5px; border-radius: 11px;
+    background: rgba(5, 8, 22, 0.7); border: 1px solid var(--border); margin-bottom: 16px;
+  }
+  .curr-btn {
+    padding: 6px 12px; border-radius: 8px; border: none; background: transparent;
+    color: var(--text-muted); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.18s;
+  }
+  .curr-btn.active {
+    background: linear-gradient(135deg, #4f46e5, #06b6d4); color: #fff;
+  }
+
+
+  /* v8-clean: Lighter, simpler, easier-to-scan layout */
+  .topbar { padding: 12px 18px !important; margin-bottom: 22px !important; }
+  .nav-links { gap: 6px !important; }
+  .nav-links a { padding: 7px 12px !important; font-size: 0.85rem !important; white-space: nowrap; }
+  .hero { padding: 18px 0 22px !important; }
+  .hero h1 { font-size: clamp(1.75rem, 3.6vw, 2.55rem) !important; margin-bottom: 10px !important; }
+  .hero p { font-size: 0.98rem !important; max-width: 600px !important; }
+  .card { padding: 22px !important; border-radius: 16px !important; }
+  .tool-grid { gap: 16px !important; }
+  .tool-card { padding: 20px !important; }
+  .tool-card h2 { font-size: 1.08rem !important; margin: 10px 0 6px !important; }
+  .tool-card p { font-size: 0.88rem !important; line-height: 1.5 !important; }
+  .quick-bar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    margin: 16px 0; padding: 12px 16px; border-radius: 12px;
+    background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.2);
+  }
+  .quick-bar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .back-link {
+    display: inline-block; margin-bottom: 12px; color: #94a3b8; text-decoration: none;
+    font-size: 0.86rem; font-weight: 600;
+  }
+  .back-link:hover { color: #22d3ee; }
+  .aff-box { padding: 16px 18px !important; margin: 14px 0 20px !important; }
+  .seo-box { padding: 18px 22px !important; }
+  .seo-box h2 { font-size: 1.05rem !important; }
+  .seo-box p { font-size: 0.9rem !important; }
+
 </style>
+<script src="kittool-config.js"></script>
 </head>
 <body>
 <div class="container">
@@ -344,25 +440,49 @@
   <!-- Subtle futuristic accent dot -->
   <circle cx="44" cy="22" r="4" fill="#22d3ee" opacity="0.9"/>
 </svg>KitTool</a>
-      <nav class="nav-links"><a href="index.html" class="active">All Tools</a><a href="merge-pdf.html">Merge PDF</a><a href="split-pdf.html">Split PDF</a><a href="jpg-to-pdf.html">JPG to PDF</a><a href="ai-text-summarizer.html">AI Summarizer</a><a href="ai-prompt-generator.html">AI Prompts</a><a href="exam-photo-resizer.html">Photo Resizer</a><a href="gst-invoice-generator.html">GST Invoice</a><a href="emi-sip-calculator.html">EMI & SIP</a><a href="resources.html">Books &amp; Pro</a></nav>
+      <nav class="nav-links"><a href="index.html" class="active">All Tools</a><a href="merge-pdf.html">PDF Suite</a><a href="ai-text-cleaner.html">AI &amp; Exam</a><a href="gst-invoice-generator.html">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav>
     </header>
   <section class="hero">
     <div class="ai-pill"><span class="pulse-dot"></span>Next-Gen Browser Suite • 100% Local & Private</div>
     <h1>Every Everyday Tool, Rebuilt for the AI Era</h1>
-    <p>12 ultra-fast PDF, AI, exam, and finance utilities running directly in your browser. Zero uploads. Zero signups. Zero limits.</p>
+    <p>16 ultra-fast PDF, AI, exam, and finance utilities running directly in your browser. Zero uploads. Zero signups. Zero limits.</p>
     <div class="search-wrap">
       <span class="search-icon">🔍</span>
       <input type="text" id="toolSearch" placeholder="Search tools instantly... (e.g. Merge PDF, AI, 20KB Photo, GST)" oninput="searchTools()">
     </div>
   </section>
   <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterTools('all', this)">⚡ All Tools (12)</button>
+      <button class="filter-btn active" onclick="filterTools('all', this)">⚡ All Tools (16)</button>
       <button class="filter-btn" onclick="filterTools('pdf', this)">📄 PDF Suite (4)</button>
-      <button class="filter-btn" onclick="filterTools('ai', this)">🤖 AI &amp; Productivity (4)</button>
-      <button class="filter-btn" onclick="filterTools('exam', this)">📸 Exam &amp; Image (2)</button>
-      <button class="filter-btn" onclick="filterTools('fin', this)">💰 Finance &amp; GST (2)</button>
+      <button class="filter-btn" onclick="filterTools('ai', this)">🤖 AI &amp; Productivity (5)</button>
+      <button class="filter-btn" onclick="filterTools('exam', this)">📸 Exam &amp; Image (4)</button>
+      <button class="filter-btn" onclick="filterTools('fin', this)">💰 Finance &amp; GST (3)</button>
     </div>
     <div class="tool-grid" id="toolGrid">
+      <a class="tool-card" data-cat="ai" data-search="ai text cleaner remove chatgpt gemini markdown stars formatter" href="ai-text-cleaner.html" style="--c:#c084fc;">
+        <div class="card-top"><div class="icon-box">🧹</div><span class="badge">AI Suite</span></div>
+        <h2>AI Text Cleaner</h2>
+        <p>Remove annoying ** stars, ### hashtags, and broken spacing from ChatGPT &amp; Gemini text in 1 click.</p>
+        <span class="card-cta">Launch tool →</span>
+      </a>
+      <a class="tool-card" data-cat="exam" data-search="cgpa to percentage calculator cbse btech engineering" href="cgpa-to-percentage.html" style="--c:#fb7185;">
+        <div class="card-top"><div class="icon-box">🎓</div><span class="badge">Exam &amp; Student</span></div>
+        <h2>CGPA to Percentage</h2>
+        <p>Convert CGPA to Percentage accurately for CBSE (9.5×), Engineering/BTech, and job application forms.</p>
+        <span class="card-cta">Launch tool →</span>
+      </a>
+      <a class="tool-card" data-cat="fin" data-search="upi qr code generator payment fixed amount phonepe gpay paytm" href="upi-qr-generator.html" style="--c:#34d399;">
+        <div class="card-top"><div class="icon-box">💳</div><span class="badge">Finance</span></div>
+        <h2>UPI Payment QR Generator</h2>
+        <p>Create a scannable UPI QR code with an optional fixed ₹ amount for Google Pay, PhonePe &amp; Paytm.</p>
+        <span class="card-cta">Launch tool →</span>
+      </a>
+      <a class="tool-card" data-cat="exam" data-search="webp png to jpg image converter" href="webp-to-jpg.html" style="--c:#60a5fa;">
+        <div class="card-top"><div class="icon-box">🖼️</div><span class="badge">Exam &amp; Image</span></div>
+        <h2>WebP / PNG to JPG</h2>
+        <p>Convert .webp or .png images into standard .jpg files accepted by every exam portal — 100% local.</p>
+        <span class="card-cta">Launch tool →</span>
+      </a>
       <a class="tool-card" data-cat="ai" data-search="ai text summarizer notes article key points" href="ai-text-summarizer.html" style="--c:#a855f7;">
         <div class="card-top"><div class="icon-box">✨</div><span class="badge">AI Suite</span></div>
         <h2>AI Text Summarizer</h2>
@@ -446,14 +566,28 @@
   <a href="resources.html" style="text-decoration:none;"><button class="action">Explore Books &amp; Software →</button></a>
 </section>
 
+  
+<section class="card" style="background:linear-gradient(135deg, rgba(245,158,11,0.16), rgba(236,72,153,0.14)); border:1px solid rgba(245,158,11,0.45); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+  <div>
+    <span class="badge" style="--c:#f59e0b; margin-bottom:8px; display:inline-block;">Community Funded</span>
+    <h2 style="margin:4px 0 6px; font-family:'Space Grotesk',sans-serif; color:#fff;">Keep KitTool 100% Free &amp; Private ☕</h2>
+    <p style="margin:0; color:#e2e8f0; font-size:0.93rem;">We don't lock tools behind paywalls or upload your files. Send a quick $3 / ₹49 tip or bonus to fund new AI &amp; PDF tools.</p>
+  </div>
+  <a href="support.html" style="text-decoration:none;"><button class="action" style="background:linear-gradient(135deg,#f59e0b,#ec4899);">💛 Fund / Tip Us →</button></a>
+</section>
+
   <section class="card seo-box">
     <h2 id="privacy">Privacy-First Architecture &amp; Terms of Use</h2>
     <p>KitTool (kittool.in) runs 100% locally inside your browser. We never upload, store, or transmit your PDFs, photos, invoices, or text to any external server. Third-party advertising partners (such as Google AdSense) may use cookies to serve relevant ads.</p>
     <p><strong>Terms:</strong> All tools on KitTool are provided "as is" for productivity and informational use. Please verify official financial, tax, and exam form figures before submission.</p>
   </section>
   <footer>
-    &copy; 2026 KitTool (kittool.in) — Next-Gen Browser Utilities. 100% Private &amp; Free. |
-    <a href="index.html#privacy">Privacy Policy &amp; Terms</a>
+    &copy; 2026 KitTool (kittool.in) — Next-Gen Browser Utilities. 100% Private &amp; Free.<br style="margin-bottom:6px;">
+    <a href="support.html" style="color:#fbbf24;">☕ Fund / Tip KitTool</a> |
+    <a href="about.html">About Us</a> |
+    <a href="resources.html">Books &amp; Pro</a> |
+    <a href="contact.html">Contact Us</a> |
+    <a href="privacy.html">Privacy Policy &amp; Terms</a>
   </footer>
 </div>
 <script>
