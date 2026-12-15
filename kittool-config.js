@@ -7,7 +7,7 @@ window.KITTOOL_CONFIG = {
   globalTipUrl: "https://buymeacoffee.com/kittool",
 
   // 3. India UPI Tip ID (Replace with your personal/business UPI ID e.g. yourname@okicici)
-  upiId: "kittool@upi",
+  upiId: "tadi.8@superyes",
   upiName: "KitTool Support",
 
   // 4. Global High-Paying SaaS Affiliate Links (Replace with your affiliate URLs once approved)
