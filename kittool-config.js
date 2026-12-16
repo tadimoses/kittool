@@ -15,4 +15,16 @@ window.KITTOOL_CONFIG = {
   aiWriterUrl: "https://www.grammarly.com/",
   vpnUrl: "https://nordvpn.com/",
   amazonUsSearchBase: "https://www.amazon.com/s?k="
+  // 5. Google Analytics 4 (auto-loads on every page)
+(function() {
+  var id = 'G-H3SDFGF7LG';
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', id);
 };
