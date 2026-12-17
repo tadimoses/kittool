@@ -7,12 +7,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="KitTool">
 <meta property="og:type" content="website">
-<meta property="og:title" content="KitTool — 26 Free PDF, Image, Exam &amp; Finance Tools Online">
-<meta property="og:description" content="26 fast, 100% private browser tools: Compress PDF 100KB, Merge/Split/Edit/Sign PDF, Any Image Converter, 20KB/50KB Exam Photo Resizer, ID Card PDF &amp; GST Invoice.">
+<meta property="og:title" content="KitTool — Free PDF, Image, Exam &amp; Finance Tools Online">
+<meta property="og:description" content="Fast, 100% private browser tools: Compress PDF 100KB, Merge/Split/Edit/Sign PDF, Any Image Converter, 20KB/50KB Exam Photo Resizer, ID Card PDF &amp; GST Invoice.">
 <meta property="og:url" content="https://kittool.in/">
 <meta name="google-site-verification" content="8FBoR4RhAA5GiTPJrJhN22iQ7-kOKOwc93Gff2oufgM" />
-<title>KitTool — 26 Free PDF, Image, Exam Photo &amp; Finance Tools Online</title>
-<meta name="description" content="KitTool (kittool.in) offers 26 free, 100% private browser utilities: Compress PDF under 100KB, Merge/Split/Edit/Sign PDF, Universal Image Converter, 20KB/50KB/Custom Exam Photo Resizer, ID Card PDF, CGPA, GST Invoice &amp; UPI QR.">
+<title>KitTool — Free PDF, Image, Exam Photo &amp; Finance Tools Online</title>
+<meta name="description" content="KitTool (kittool.in) offers free, 100% private browser utilities: Compress PDF under 100KB, Merge/Split/Edit/Sign PDF, Universal Image Converter, 20KB/50KB/Custom Exam Photo Resizer, ID Card PDF, CGPA, GST Invoice &amp; UPI QR.">
 <meta name="keywords" content="kittool, free pdf tools, compress pdf 100kb, merge pdf, edit pdf, sign pdf, 20kb photo resizer, image converter, id card front back pdf, gst invoice generator, cgpa to percentage">
 <link rel="canonical" href="https://kittool.in/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -24,7 +24,7 @@
   "name": "KitTool",
   "alternateName": ["KitTool Online Tools", "kittool.in"],
   "url": "https://kittool.in/",
-  "description": "26 free browser-based PDF, Image, Exam Photo, AI, and Finance tools — 100% private with zero uploads."
+  "description": "Free browser-based PDF, Image, Exam Photo, AI, and Finance tools — 100% private with zero uploads."
 }
 </script>
 <style>
@@ -514,13 +514,13 @@
   <path d="M26 48L50 40L46 52H22L26 48Z" fill="url(#ktGrad2)"/>
   <!-- Subtle futuristic accent dot -->
   <circle cx="44" cy="22" r="4" fill="#22d3ee" opacity="0.9"/>
-</svg>KitTool</a><nav class="nav-links"><a href="index.html" class="active">All Tools</a><a href="merge-pdf.html">PDF Suite</a><a href="exam-photo-resizer.html">Exam &amp; Image</a><a href="ai-text-cleaner.html">AI Tools</a><a href="gst-invoice-generator.html">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav></header>
+</svg>KitTool</a><nav class="nav-links"><a href="#all" class="active" onclick="navCat('all', event)">All Tools</a><a href="#pdf" onclick="navCat('pdf', event)">PDF Suite</a><a href="#exam" onclick="navCat('exam', event)">Exam &amp; Image</a><a href="#ai" onclick="navCat('ai', event)">AI Tools</a><a href="#fin" onclick="navCat('fin', event)">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav></header>
   <section class="hero">
-    <h1>26 Free PDF, Image, Exam &amp; Finance Tools</h1>
+    <h1>Free PDF, Image, Exam &amp; Finance Tools</h1>
     <p>100% local in your browser — zero uploads, zero logins, zero watermarks.</p>
     <div class="search-wrap">
       <span class="search-icon">🔍</span>
-      <input type="text" id="toolSearch" placeholder="Search 26 tools... (e.g. Compress PDF, 20KB Photo, Image Converter, Sign, GST)" oninput="searchTools()">
+      <input type="text" id="toolSearch" placeholder="Search tools... (e.g. Compress PDF, 20KB Photo, Image Converter, Sign, GST)" oninput="searchTools()">
     </div>
   </section>
 
@@ -711,7 +711,7 @@
   </details>
 
   <footer>
-    &copy; 2026 KitTool (kittool.in) — 26 Free, Private Browser Utilities. Zero Uploads.<br style="margin-bottom:6px;">
+    &copy; 2026 KitTool (kittool.in) — Free, Private Browser Utilities. Zero Uploads.<br style="margin-bottom:6px;">
     <a href="support.html" style="color:#fbbf24;">☕ Fund / Tip KitTool</a> |
     <a href="about.html">About Us</a> |
     <a href="resources.html">Books &amp; Pro</a> |
@@ -720,6 +720,23 @@
   </footer>
 </div>
 <script>
+  function navCat(cat, e) {
+    if (e) e.preventDefault();
+    const map = { all: 0, pdf: 1, exam: 2, ai: 3, fin: 4 };
+    const btns = document.querySelectorAll('.filter-bar .filter-btn');
+    const targetBtn = btns[map[cat] ?? 0];
+    filterTools(cat, targetBtn);
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    const navMatch = document.querySelector(`.nav-links a[href="#${cat}"]`);
+    if (navMatch) navMatch.classList.add('active');
+    if (history.replaceState) history.replaceState(null, '', '#' + cat);
+    const bar = document.querySelector('.filter-bar');
+    if (bar && cat !== 'all') bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('DOMContentLoaded', () => {
+    const h = (location.hash || '').replace('#', '').toLowerCase();
+    if (['pdf', 'exam', 'ai', 'fin'].includes(h)) navCat(h);
+  });
   function filterTools(cat, btn) {
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     if (btn) btn.classList.add('active');
