@@ -3,21 +3,24 @@ window.KITTOOL_CONFIG = {
   // 1. Amazon India Affiliate Tag (ACTIVE)
   amazonInTag: "kittool-21",
 
-  // 2. Global / US Tip Link (Create free at buymeacoffee.com or ko-fi.com and paste your link below)
+  // 2. Global / US Tip Link
   globalTipUrl: "https://buymeacoffee.com/kittool",
 
-  // 3. India UPI Tip ID (Replace with your personal/business UPI ID e.g. yourname@okicici)
+  // 3. India UPI Tip ID (ACTIVE)
   upiId: "tadi.8@superyes",
   upiName: "KitTool Support",
 
-  // 4. Global High-Paying SaaS Affiliate Links (Replace with your affiliate URLs once approved)
+  // 4. RML AI Digital Services Lead Link
+  rmlServiceUrl: "https://rmlaidigital.netlify.app/",
+
+  // 5. Global High-Paying SaaS Affiliate Links
   hostingUrl: "https://www.hostinger.com/",
   aiWriterUrl: "https://www.grammarly.com/",
   vpnUrl: "https://nordvpn.com/",
   amazonUsSearchBase: "https://www.amazon.com/s?k="
 };
 
-// 5. Google Analytics 4 (auto-loads on every page)
+// 6. Google Analytics 4 (auto-loads on every page)
 (function() {
   var id = 'G-H3SDFGF7LG';
   var s = document.createElement('script');

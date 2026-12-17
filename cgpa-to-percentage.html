@@ -389,6 +389,96 @@
   .seo-box h2 { font-size: 1.05rem !important; }
   .seo-box p { font-size: 0.9rem !important; }
 
+
+/* === KitTool v9 Compact & Tool-First Upgrades === */
+  .container { max-width: 1280px !important; }
+  .topbar { margin: 10px auto 14px !important; padding: 10px 16px !important; }
+  .hero { padding: 12px 12px 12px !important; margin-bottom: 12px !important; }
+  .hero h1 { font-size: clamp(1.4rem, 2.6vw, 2.05rem) !important; margin: 4px 0 6px !important; }
+  .hero p { font-size: 0.92rem !important; margin: 0 auto 10px !important; max-width: 680px; }
+  .hero-tool { text-align: left !important; padding: 4px 4px 10px !important; margin-bottom: 10px !important; }
+  .hero-tool h1 { font-size: clamp(1.25rem, 2.2vw, 1.7rem) !important; margin: 0 !important; }
+  .hero-tool p { font-size: 0.87rem !important; margin: 3px 0 0 !important; color: var(--text-muted); max-width: none !important; }
+  .tool-grid {
+    grid-template-columns: repeat(auto-fill, minmax(222px, 1fr)) !important;
+    gap: 11px !important;
+    margin-bottom: 24px !important;
+  }
+  .tool-card {
+    padding: 13px 14px !important;
+    border-radius: 14px !important;
+  }
+  .tool-card .card-top { margin-bottom: 7px !important; }
+  .tool-card .icon-box { width: 32px !important; height: 32px !important; font-size: 1.02rem !important; border-radius: 9px !important; }
+  .tool-card .badge { font-size: 0.66rem !important; padding: 2px 8px !important; }
+  .tool-card h2 { font-size: 0.95rem !important; margin: 0 0 3px !important; line-height: 1.25; }
+  .tool-card p { font-size: 0.79rem !important; line-height: 1.35 !important; margin: 0 0 8px !important; color: var(--text-muted); }
+  .tool-card .card-cta { font-size: 0.76rem !important; margin-top: auto; }
+  .filter-bar { gap: 7px !important; margin-bottom: 14px !important; }
+  .filter-btn { padding: 6px 12px !important; font-size: 0.81rem !important; }
+  .search-wrap { margin-top: 8px !important; }
+  .search-wrap input { padding: 10px 15px 10px 40px !important; font-size: 0.9rem !important; }
+  .back-link { margin-bottom: 4px !important; font-size: 0.82rem !important; display: inline-block; }
+
+  details.seo-details { padding: 13px 18px !important; margin-top: 14px; }
+  details.seo-details summary {
+    cursor: pointer; font-weight: 700; font-size: 0.93rem; color: #e2e8f0;
+    list-style: none; display: flex; align-items: center; justify-content: space-between;
+  }
+  details.seo-details summary::-webkit-details-marker { display: none; }
+  details.seo-details summary::after { content: "▾"; color: var(--cyan); font-size: 1.1rem; transition: transform 0.2s; }
+  details.seo-details[open] summary::after { transform: rotate(180deg); }
+  details.seo-details .seo-body { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 0.89rem; color: var(--text-muted); line-height: 1.55; }
+  details.seo-details h2 { font-size: 1.05rem; color: #fff; margin: 0 0 6px; }
+  details.seo-details h3 { font-size: 0.94rem; color: var(--cyan); margin: 12px 0 4px; }
+
+  .related-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    margin: 14px 0; padding: 11px 14px; border-radius: 13px;
+    background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border);
+  }
+  .related-bar span { font-size: 0.81rem; font-weight: 700; color: var(--text-muted); margin-right: 4px; }
+  .related-pill {
+    font-size: 0.79rem; font-weight: 600; color: #e2e8f0; text-decoration: none;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(99, 102, 241, 0.14); border: 1px solid rgba(99, 102, 241, 0.35);
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .related-pill:hover { background: rgba(99, 102, 241, 0.32); border-color: var(--cyan); color: #fff; }
+
+  .rml-banner {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    margin: 14px 0; padding: 14px 18px; border-radius: 14px;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 27, 75, 0.88));
+    border: 1px solid rgba(34, 211, 238, 0.4);
+  }
+  .rml-banner h3 { margin: 0 0 3px; font-size: 0.97rem; color: #fff; }
+  .rml-banner p { margin: 0; font-size: 0.82rem; color: #cbd5e1; }
+  .rml-btn {
+    display: inline-block; padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.83rem;
+    text-decoration: none; color: #050816; background: linear-gradient(90deg, #22d3ee, #38bdf8);
+    white-space: nowrap;
+  }
+  .rml-btn:hover { filter: brightness(1.08); }
+
+  .preset-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0 12px; }
+  .preset-chip {
+    padding: 6px 12px; border-radius: 8px; font-size: 0.81rem; font-weight: 600; cursor: pointer;
+    background: rgba(99, 102, 241, 0.14); border: 1px solid rgba(129, 140, 248, 0.35); color: #e2e8f0;
+  }
+  .preset-chip.active, .preset-chip:hover { background: var(--primary); color: #fff; border-color: var(--cyan); }
+  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 11px; margin-top: 14px; }
+  .thumb-card { background: rgba(10, 15, 30, 0.85); border: 1px solid var(--border); border-radius: 10px; padding: 8px; text-align: center; }
+  .thumb-card img, .thumb-card canvas { max-width: 100%; border-radius: 6px; background: #fff; display: block; margin: 0 auto 6px; }
+  .status-msg { margin-top: 10px; font-weight: 600; font-size: 0.88rem; color: var(--cyan); }
+  .sig-pad { background: #ffffff; border-radius: 10px; border: 2px solid rgba(129,140,248,0.45); cursor: crosshair; touch-action: none; display: block; width: 100%; max-width: 460px; height: 150px; }
+  @media (max-width: 640px) {
+    .tool-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
+    .tool-card { padding: 11px 10px !important; }
+    .tool-card h2 { font-size: 0.86rem !important; }
+    .tool-card p { font-size: 0.73rem !important; }
+  }
+
 </style>
 <script src="kittool-config.js"></script>
 </head>
@@ -417,8 +507,7 @@
       <nav class="nav-links"><a href="index.html">All Tools</a><a href="merge-pdf.html">PDF Suite</a><a href="ai-text-cleaner.html" class="active">AI &amp; Exam</a><a href="gst-invoice-generator.html">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav>
     </header>
   <a class="back-link no-print" href="index.html">← All Tools</a>
-  <section class="hero">
-    <div class="ai-pill"><span class="pulse-dot"></span>Exam & Student • Instant Converter</div>
+  <section class="hero hero-tool">
     <h1>CGPA to Percentage Calculator</h1>
     <p>Convert CGPA to Percentage accurately for CBSE, Engineering/BTech, and government job forms.</p>
   </section>
@@ -456,10 +545,8 @@
       <button class="action">View on Amazon →</button>
     </a>
   </div>
-  <section class="card seo-box">
-    <h2>How CGPA to Percentage Works in India</h2>
-    <p>CBSE and many Indian universities multiply CGPA by <strong>9.5</strong>, while several engineering universities use <strong>(CGPA - 0.75) × 10</strong> or <strong>CGPA × 10</strong>. Always check your marksheet back-side for your official university rule.</p>
-  </section>
+  <details class="card seo-details no-print"><summary>📖 How to Use &amp; FAQ</summary><div class="seo-body"><h2>How CGPA to Percentage Works in India</h2>
+    <p>CBSE and many Indian universities multiply CGPA by <strong>9.5</strong>, while several engineering universities use <strong>(CGPA - 0.75) × 10</strong> or <strong>CGPA × 10</strong>. Always check your marksheet back-side for your official university rule.</p></div></details>
   <footer>
     &copy; 2026 KitTool (kittool.in) — Next-Gen Browser Utilities. 100% Private &amp; Free.<br style="margin-bottom:6px;">
     <a href="support.html" style="color:#fbbf24;">☕ Fund / Tip KitTool</a> |

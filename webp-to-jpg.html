@@ -7,13 +7,28 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="KitTool">
 <meta property="og:type" content="website">
-<meta name="google-site-verification" content="8FBoR4RhAA5GiTPJrJhN22iQ7-kOKOwc93Gff2oufgM" />
-<title>Free WebP & PNG to JPG Converter Online | KitTool</title>
-<meta name="description" content="Convert WebP and PNG images to crisp JPG format instantly in your browser on KitTool. 100% private, zero uploads, ideal for exam portals and forms.">
-<meta name="keywords" content="webp to jpg converter free, png to jpg online, convert webp image india">
+<meta property="og:title" content="Universal Image Converter (Any Format to JPG, PNG, WEBP, BMP, ICO, PDF) — KitTool">
+<meta property="og:description" content="Free universal online image converter. Convert any image format (WEBP, PNG, JPG, GIF, BMP, AVIF, SVG) to JPG, PNG, WEBP, BMP, ICO, or PDF directly in your browser.">
+<meta property="og:url" content="https://kittool.in/webp-to-jpg.html">
+<title>Universal Image Converter (Any Format to JPG, PNG, WEBP, BMP, ICO, PDF) — KitTool</title>
+<meta name="description" content="Free universal online image converter. Convert any image format (WEBP, PNG, JPG, GIF, BMP, AVIF, SVG) to JPG, PNG, WEBP, BMP, ICO, or PDF directly in your browser.">
+<meta name="keywords" content="image converter online free, webp to jpg, png to jpg, jpg to png, jpg to webp, image to ico, image to pdf, any image converter">
 <link rel="canonical" href="https://kittool.in/webp-to-jpg.html">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-
+<script src="kittool-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Universal Image Converter (Any to Any)",
+  "url": "https://kittool.in/webp-to-jpg.html",
+  "description": "Free universal online image converter. Convert any image format (WEBP, PNG, JPG, GIF, BMP, AVIF, SVG) to JPG, PNG, WEBP, BMP, ICO, or PDF directly in your browser.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+}
+</script>
 <style>
   :root {
     --bg: #050816;
@@ -318,6 +333,7 @@
   .aff-box p { margin: 0; font-size: 0.88rem; color: #cbd5e1; }
   .aff-tag { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #f472b6; }
 
+
   .tip-nav-btn {
     background: linear-gradient(135deg, #f59e0b, #ec4899) !important;
     color: #fff !important;
@@ -389,13 +405,100 @@
   .seo-box h2 { font-size: 1.05rem !important; }
   .seo-box p { font-size: 0.9rem !important; }
 
+
+  /* === KitTool v9 Compact & Tool-First Upgrades === */
+  .container { max-width: 1280px !important; }
+  .topbar { margin: 10px auto 14px !important; padding: 10px 16px !important; }
+  .hero { padding: 12px 12px 12px !important; margin-bottom: 12px !important; }
+  .hero h1 { font-size: clamp(1.4rem, 2.6vw, 2.05rem) !important; margin: 4px 0 6px !important; }
+  .hero p { font-size: 0.92rem !important; margin: 0 auto 10px !important; max-width: 680px; }
+  .hero-tool { text-align: left !important; padding: 4px 4px 10px !important; margin-bottom: 10px !important; }
+  .hero-tool h1 { font-size: clamp(1.25rem, 2.2vw, 1.7rem) !important; margin: 0 !important; }
+  .hero-tool p { font-size: 0.87rem !important; margin: 3px 0 0 !important; color: var(--text-muted); max-width: none !important; }
+  .tool-grid {
+    grid-template-columns: repeat(auto-fill, minmax(222px, 1fr)) !important;
+    gap: 11px !important;
+    margin-bottom: 24px !important;
+  }
+  .tool-card {
+    padding: 13px 14px !important;
+    border-radius: 14px !important;
+  }
+  .tool-card .card-top { margin-bottom: 7px !important; }
+  .tool-card .icon-box { width: 32px !important; height: 32px !important; font-size: 1.02rem !important; border-radius: 9px !important; }
+  .tool-card .badge { font-size: 0.66rem !important; padding: 2px 8px !important; }
+  .tool-card h2 { font-size: 0.95rem !important; margin: 0 0 3px !important; line-height: 1.25; }
+  .tool-card p { font-size: 0.79rem !important; line-height: 1.35 !important; margin: 0 0 8px !important; color: var(--text-muted); }
+  .tool-card .card-cta { font-size: 0.76rem !important; margin-top: auto; }
+  .filter-bar { gap: 7px !important; margin-bottom: 14px !important; }
+  .filter-btn { padding: 6px 12px !important; font-size: 0.81rem !important; }
+  .search-wrap { margin-top: 8px !important; }
+  .search-wrap input { padding: 10px 15px 10px 40px !important; font-size: 0.9rem !important; }
+  .back-link { margin-bottom: 4px !important; font-size: 0.82rem !important; display: inline-block; }
+
+  details.seo-details { padding: 13px 18px !important; margin-top: 14px; }
+  details.seo-details summary {
+    cursor: pointer; font-weight: 700; font-size: 0.93rem; color: #e2e8f0;
+    list-style: none; display: flex; align-items: center; justify-content: space-between;
+  }
+  details.seo-details summary::-webkit-details-marker { display: none; }
+  details.seo-details summary::after { content: "▾"; color: var(--cyan); font-size: 1.1rem; transition: transform 0.2s; }
+  details.seo-details[open] summary::after { transform: rotate(180deg); }
+  details.seo-details .seo-body { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 0.89rem; color: var(--text-muted); line-height: 1.55; }
+  details.seo-details h2 { font-size: 1.05rem; color: #fff; margin: 0 0 6px; }
+  details.seo-details h3 { font-size: 0.94rem; color: var(--cyan); margin: 12px 0 4px; }
+
+  .related-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    margin: 14px 0; padding: 11px 14px; border-radius: 13px;
+    background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border);
+  }
+  .related-bar span { font-size: 0.81rem; font-weight: 700; color: var(--text-muted); margin-right: 4px; }
+  .related-pill {
+    font-size: 0.79rem; font-weight: 600; color: #e2e8f0; text-decoration: none;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(99, 102, 241, 0.14); border: 1px solid rgba(99, 102, 241, 0.35);
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .related-pill:hover { background: rgba(99, 102, 241, 0.32); border-color: var(--cyan); color: #fff; }
+
+  .rml-banner {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    margin: 14px 0; padding: 14px 18px; border-radius: 14px;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 27, 75, 0.88));
+    border: 1px solid rgba(34, 211, 238, 0.4);
+  }
+  .rml-banner h3 { margin: 0 0 3px; font-size: 0.97rem; color: #fff; }
+  .rml-banner p { margin: 0; font-size: 0.82rem; color: #cbd5e1; }
+  .rml-btn {
+    display: inline-block; padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.83rem;
+    text-decoration: none; color: #050816; background: linear-gradient(90deg, #22d3ee, #38bdf8);
+    white-space: nowrap;
+  }
+  .rml-btn:hover { filter: brightness(1.08); }
+
+  .preset-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0 12px; }
+  .preset-chip {
+    padding: 6px 12px; border-radius: 8px; font-size: 0.81rem; font-weight: 600; cursor: pointer;
+    background: rgba(99, 102, 241, 0.14); border: 1px solid rgba(129, 140, 248, 0.35); color: #e2e8f0;
+  }
+  .preset-chip.active, .preset-chip:hover { background: var(--primary); color: #fff; border-color: var(--cyan); }
+  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 11px; margin-top: 14px; }
+  .thumb-card { background: rgba(10, 15, 30, 0.85); border: 1px solid var(--border); border-radius: 10px; padding: 8px; text-align: center; }
+  .thumb-card img, .thumb-card canvas { max-width: 100%; border-radius: 6px; background: #fff; display: block; margin: 0 auto 6px; }
+  .status-msg { margin-top: 10px; font-weight: 600; font-size: 0.88rem; color: var(--cyan); }
+  .sig-pad { background: #ffffff; border-radius: 10px; border: 2px solid rgba(129,140,248,0.45); cursor: crosshair; touch-action: none; display: block; width: 100%; max-width: 460px; height: 150px; }
+  @media (max-width: 640px) {
+    .tool-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
+    .tool-card { padding: 11px 10px !important; }
+    .tool-card h2 { font-size: 0.86rem !important; }
+    .tool-card p { font-size: 0.73rem !important; }
+  }
 </style>
-<script src="kittool-config.js"></script>
 </head>
 <body>
 <div class="container">
-  <header class="topbar">
-      <a class="brand" href="index.html"><svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+  <header class="topbar"><a class="brand" href="index.html"><svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
   <defs>
     <linearGradient id="ktGrad1" x1="10" y1="8" x2="34" y2="54" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22d3ee"/>
@@ -413,51 +516,57 @@
   <path d="M26 48L50 40L46 52H22L26 48Z" fill="url(#ktGrad2)"/>
   <!-- Subtle futuristic accent dot -->
   <circle cx="44" cy="22" r="4" fill="#22d3ee" opacity="0.9"/>
-</svg>KitTool</a>
-      <nav class="nav-links"><a href="index.html">All Tools</a><a href="merge-pdf.html">PDF Suite</a><a href="ai-text-cleaner.html" class="active">AI &amp; Exam</a><a href="gst-invoice-generator.html">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav>
-    </header>
-  <a class="back-link no-print" href="index.html">← All Tools</a>
-  <section class="hero">
-    <div class="ai-pill"><span class="pulse-dot"></span>Exam & Image • Local Conversion</div>
-    <h1>WebP / PNG to JPG Converter</h1>
-    <p>Convert .webp or .png images into standard .jpg files accepted by every portal — 100% local.</p>
+</svg>KitTool</a><nav class="nav-links"><a href="index.html">All Tools</a><a href="merge-pdf.html">PDF Suite</a><a href="exam-photo-resizer.html" class="active">Exam &amp; Image</a><a href="ai-text-cleaner.html">AI Tools</a><a href="gst-invoice-generator.html">Finance</a><a href="resources.html">Books &amp; Pro</a><a href="support.html" class="tip-nav-btn">☕ Support</a></nav></header>
+  <a class="back-link no-print" href="index.html">← All 26 Tools</a>
+  <section class="hero hero-tool">
+    <h1>Universal Image Converter (Any to Any)</h1>
+    <p>Convert JPG, PNG, WEBP, GIF, BMP, AVIF, or SVG into JPG, PNG, WEBP, BMP, ICO, or PDF locally.</p>
   </section>
+
   <div class="card">
       <div class="grid">
-        <div><label>Select Image (WebP / PNG)</label><input type="file" id="convFile" accept="image/webp,image/png,image/*"></div>
-        <div><label>JPG Quality (10% - 100%)</label><input type="number" id="convQ" value="92" min="10" max="100"></div>
+        <div><label>Select Any Image (JPG, PNG, WEBP, GIF, BMP, AVIF, SVG)</label><input type="file" id="convFile" accept="image/*"></div>
+        <div><label>Convert To Format</label>
+          <select id="outFmt">
+            <option value="image/jpeg" data-ext="jpg">JPG / JPEG (Universal)</option>
+            <option value="image/png" data-ext="png">PNG (Lossless / Transparent)</option>
+            <option value="image/webp" data-ext="webp">WEBP (Small Web Size)</option>
+            <option value="image/bmp" data-ext="bmp">BMP (Bitmap)</option>
+            <option value="ico" data-ext="ico">ICO (Website Favicon 128×128)</option>
+            <option value="pdf" data-ext="pdf">PDF Document (Single Page)</option>
+          </select>
+        </div>
+        <div><label>Quality (<span id="qVal">92</span>%)</label><input type="range" id="convQ" min="10" max="100" value="92" oninput="document.getElementById('qVal').textContent=this.value"></div>
+        <div><label>Resize Max Width (px, optional)</label><input type="number" id="convW" placeholder="Keep original width" min="16" max="8000"></div>
       </div>
-      <button class="action" onclick="convertToJPG()">🖼️ Convert to JPG</button>
-      <div id="convPrev" class="preview-box" style="display:none;">
-        <img id="convImg" alt="Converted JPG"><br>
-        <p id="convInfo" style="color:var(--cyan); font-weight:700;"></p>
-        <a id="convDl" download="kittool-converted.jpg"><button class="action">Download JPG</button></a>
+      <button class="action" onclick="convertAnyImage()">🔄 Convert Image</button>
+      <div id="convPrev" class="preview-box" style="display:none; margin-top:14px;">
+        <img id="convImg" alt="Converted Preview" style="max-height:240px; border-radius:8px;"><br>
+        <p id="convInfo" class="status-msg"></p>
+        <a id="convDl" download="kittool-converted.jpg"><button class="action">⬇ Download Converted File</button></a>
       </div>
     </div>
-  
+
   <div class="quick-bar no-print">
-    <span style="font-size:0.86rem; color:#cbd5e1; font-weight:600;">100% Free &amp; Local — Like this tool?</span>
+    <span style="font-size:0.84rem; color:#cbd5e1; font-weight:600;">100% Free &amp; Private — Like this tool?</span>
     <div class="quick-bar-actions">
-      <a class="wa-btn" href="https://api.whatsapp.com/send?text=Check%20out%20this%20free%20WebP%20to%20JPG%20Converter%20on%20KitTool%20(100%%20private,%20works%20in%20browser)%3A%20https%3A%2F%2Fkittool.in%2Fwebp-to-jpg.html" target="_blank" rel="noopener" style="padding:7px 13px; font-size:0.82rem;">💬 Share</a>
+      <a class="wa-btn" href="https://api.whatsapp.com/send?text=Check%20out%20this%20free%20Universal%20Image%20Converter%20%28Any%20to%20Any%29%20on%20KitTool%20%28100%25%20private%2C%20works%20in%20browser%29%3A%20https%3A//kittool.in/webp-to-jpg.html" target="_blank" rel="noopener" style="padding:7px 13px; font-size:0.82rem;">💬 Share on WhatsApp</a>
       <a class="tip-btn" href="support.html" style="padding:7px 13px; font-size:0.82rem;">☕ Tip / Support</a>
     </div>
   </div>
-  <div class="aff-box no-print" style="margin-top:18px;">
-    <div>
-      <div class="aff-tag">Recommended on Amazon • Affiliate</div>
-      <h3>External Drives & Photo Storage</h3>
-      <p>Back up your important photos and documents safely.</p>
-    </div>
-    <a href="https://www.amazon.in/s?k=sandisk+pendrive+external+hard+drive&tag=kittool-21" target="_blank" rel="nofollow sponsored noopener" style="text-decoration:none;">
-      <button class="action">View on Amazon →</button>
-    </a>
-  </div>
-  <section class="card seo-box">
-    <h2>Why Convert WebP to JPG?</h2>
-    <p>Many websites save images in <code>.webp</code> format, which government exam portals, older Windows apps, and resume builders often reject. KitTool converts them to universal <code>.jpg</code> locally without uploading your image.</p>
-  </section>
+  
+  <div class="related-bar no-print"><span>Related tools:</span><a class="related-pill" href="exam-photo-resizer.html">📸 Exam Photo Resizer</a><a class="related-pill" href="jpg-to-pdf.html">📄 JPG to PDF</a><a class="related-pill" href="pdf-to-jpg.html">🖼️ PDF to JPG</a><a class="related-pill" href="scan-to-pdf.html">📱 Scan to PDF</a></div>
+
+  <details class="card seo-details no-print">
+    <summary>📖 How to Use &amp; Frequently Asked Questions</summary>
+    <div class="seo-body"><h2>Convert Any Image Format Instantly in Your Browser</h2>
+    <p>Drop any <code>.webp</code>, <code>.png</code>, <code>.jpg</code>, <code>.gif</code>, <code>.bmp</code>, <code>.avif</code>, or <code>.svg</code> file and convert it to <strong>JPG, PNG, WEBP, BMP, ICO, or PDF</strong> with custom quality and resize controls.</p>
+    <h3>100% Private &amp; Zero Uploads</h3>
+    <p>Conversion runs locally on your phone or laptop using HTML5 Canvas—no server uploads, no watermarks, and no file limits.</p></div>
+  </details>
+
   <footer>
-    &copy; 2026 KitTool (kittool.in) — Next-Gen Browser Utilities. 100% Private &amp; Free.<br style="margin-bottom:6px;">
+    &copy; 2026 KitTool (kittool.in) — 26 Free, Private Browser Utilities. Zero Uploads.<br style="margin-bottom:6px;">
     <a href="support.html" style="color:#fbbf24;">☕ Fund / Tip KitTool</a> |
     <a href="about.html">About Us</a> |
     <a href="resources.html">Books &amp; Pro</a> |
@@ -466,25 +575,57 @@
   </footer>
 </div>
 <script>
-    function convertToJPG() {
+    async function convertAnyImage() {
       const file = document.getElementById('convFile').files[0];
-      if (!file) return alert('Please select a WebP or PNG image.');
-      const q = Math.min(1, Math.max(0.1, (parseInt(document.getElementById('convQ').value) || 92) / 100));
+      if (!file) return alert('Please select an image first.');
+      const sel = document.getElementById('outFmt');
+      const fmt = sel.value;
+      const ext = sel.options[sel.selectedIndex].dataset.ext;
+      const q = (parseInt(document.getElementById('convQ').value) || 92) / 100;
+      const maxW = parseInt(document.getElementById('convW').value) || 0;
+      const baseName = file.name.replace(/\.[^.]+$/, '') || 'kittool-image';
+
       const reader = new FileReader();
       reader.onload = e => {
         const img = new Image();
-        img.onload = () => {
+        img.onload = async () => {
+          let w = img.width, h = img.height;
+          if (fmt === 'ico') { w = 128; h = 128; }
+          else if (maxW && maxW < w) { h = Math.round(h * (maxW / w)); w = maxW; }
+
           const canvas = document.createElement('canvas');
-          canvas.width = img.width; canvas.height = img.height;
+          canvas.width = w; canvas.height = h;
           const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#ffffff';
-          ctx.fillRect(0, 0, canvas.width, canvas.height);
-          ctx.drawImage(img, 0, 0);
-          const url = canvas.toDataURL('image/jpeg', q);
-          const kb = ((url.length * 0.75) / 1024).toFixed(1);
+          if (fmt === 'image/jpeg' || fmt === 'image/bmp' || fmt === 'pdf') {
+            ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h);
+          }
+          ctx.drawImage(img, 0, 0, w, h);
+
+          if (fmt === 'pdf') {
+            const jpgUrl = canvas.toDataURL('image/jpeg', q);
+            const jpgBytes = await fetch(jpgUrl).then(r => r.arrayBuffer());
+            const pdfDoc = await PDFLib.PDFDocument.create();
+            const embedded = await pdfDoc.embedJpg(jpgBytes);
+            const page = pdfDoc.addPage([w, h]);
+            page.drawImage(embedded, { x: 0, y: 0, width: w, height: h });
+            const pdfBytes = await pdfDoc.save();
+            const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+            const url = URL.createObjectURL(blob);
+            document.getElementById('convImg').src = jpgUrl;
+            document.getElementById('convDl').href = url;
+            document.getElementById('convDl').download = `${baseName}.pdf`;
+            document.getElementById('convInfo').textContent = `✓ Converted to PDF (${(pdfBytes.length/1024).toFixed(1)} KB • ${w}×${h}px)`;
+            document.getElementById('convPrev').style.display = 'block';
+            return;
+          }
+
+          const mime = (fmt === 'ico') ? 'image/png' : fmt;
+          const url = canvas.toDataURL(mime, q);
+          const kb = ((url.length - url.indexOf(',') - 1) * 0.75 / 1024).toFixed(1);
           document.getElementById('convImg').src = url;
           document.getElementById('convDl').href = url;
-          document.getElementById('convInfo').textContent = `✓ Converted to JPG (${kb} KB • ${img.width}×${img.height}px)`;
+          document.getElementById('convDl').download = `${baseName}.${ext}`;
+          document.getElementById('convInfo').textContent = `✓ Converted to ${ext.toUpperCase()} (${kb} KB • ${w}×${h}px)`;
           document.getElementById('convPrev').style.display = 'block';
         };
         img.src = e.target.result;
